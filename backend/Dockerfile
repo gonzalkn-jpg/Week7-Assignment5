@@ -1,4 +1,4 @@
-# Dockerfile commands
+# Backend Dockerfile commands
 
 # Use a Node.js base image
 FROM node:18-alpine
@@ -10,7 +10,7 @@ WORKDIR /app
 COPY package*.json ./
 
 # Install dependencies
-RUN npm Install
+RUN npm install
 
 # Copy app files
 COPY . .
