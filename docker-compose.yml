@@ -17,5 +17,5 @@ services:
     environment:
       - VITE_API_URL=http://localhost:5000
 
-  volumes:
-    db-data:
+volumes:
+  db-data:
